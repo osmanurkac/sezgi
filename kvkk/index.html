@@ -27,6 +27,7 @@
     <tr><td>Müşteri işlem</td><td>Abonelik ve satın alma durumu, günlük kullanım sayaçları</td><td>Sunucu, RevenueCat</td></tr>
     <tr><td>Kullanıcı içeriği</td><td>Ekran görüntüsünden okunan ya da yapıştırılan mesaj metinleri, taslaklar, notlar, koç mesajları; İlk Mesaj özelliğinde seçilen story/profil görseli</td><td>Cihaz; onayla yapay zekâ sağlayıcısına (sunucuda saklanmaz)</td></tr>
     <tr><td>Kullanım ve teknik veriler</td><td>Açılan ekranlar ve kullanılan özellikler (içeriksiz olaylar), çökme raporları, Firebase uygulama örneği kimliği, cihaz modeli, işletim sistemi sürümü, dil</td><td>Cihaz; Google Firebase (Analytics, Crashlytics)</td></tr>
+    <tr><td>Pazarlama (reklam ölçümü)</td><td>Kurulum/açılış ve huni olayları (içeriksiz), deneme ve abonelik olayları (ürün, tutar), Meta anonim kimliği; yalnız iOS izleme izni verilirse reklam kimliği (IDFA)</td><td>Cihaz; Meta (SDK ve RevenueCat üzerinden Conversions API)</td></tr>
     <tr><td>Diğer</td><td>Yaş aralığı, ton ve yazım stili tercihleri, "cevap geldi mi" geri bildirimleri</td><td>Cihaz; istatistik olarak sunucu (içeriksiz)</td></tr>
   </table>
   </div>
@@ -38,6 +39,7 @@
     <li>Ücretsiz kullanım sınırlarının ve abonelik haklarının yönetilmesi,</li>
     <li>Hizmetin güvenliğinin sağlanması ve kötüye kullanımın önlenmesi,</li>
     <li>Hizmet kalitesinin ve tahminlerin doğruluğunun iyileştirilmesi (içeriksiz istatistiklerle),</li>
+    <li>Reklam kampanyalarımızın etkinliğinin ölçülmesi ve reklamların ilgili kişilere ulaştırılması,</li>
     <li>Talep ve şikâyetlerinizin yanıtlanması, yasal yükümlülüklerin yerine getirilmesi.</li>
   </ul>
 
@@ -46,6 +48,7 @@
     <li>Hizmetin sunulması için gerekli işlemler: bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (KVKK m.5/2-c),</li>
     <li>Güvenlik ve kötüye kullanımın önlenmesi: temel hak ve özgürlüklerinize zarar vermemek kaydıyla veri sorumlusunun meşru menfaati (m.5/2-f),</li>
     <li>Mesaj metinlerinin ve görsellerin yapay zekâ sağlayıcısına iletilmesi ve yurt dışına aktarımı: Uygulamadaki onay ekranında verdiğiniz <strong>açık rıza</strong> (m.5/1, m.9). Onay vermezseniz Uygulama yalnızca örnek modda çalışır,</li>
+    <li>Reklam ölçümü amacıyla Meta'ya aktarım ve yurt dışına aktarım: iOS'un izleme iznine verdiğiniz <strong>açık rıza</strong> (m.5/1, m.9); izin vermezseniz reklam kimliğiniz paylaşılmaz, yalnız Apple'ın toplu ölçüm yöntemleri kullanılır,</li>
     <li>Yasal yükümlülükler: kanunlarda açıkça öngörülmesi ve hukuki yükümlülüğün yerine getirilmesi (m.5/2-a, ç).</li>
   </ul>
 
@@ -54,6 +57,7 @@
     <li><strong>Anthropic, PBC (ABD):</strong> yapay zekâ analizi; yalnızca açık rızanızla, içerik model eğitiminde kullanılmaz.</li>
     <li><strong>RevenueCat, Inc. (ABD):</strong> abonelik durumunun yönetimi.</li>
     <li><strong>Google LLC (ABD):</strong> Firebase Analytics ve Crashlytics; içeriksiz kullanım istatistikleri ve çökme raporları (reklam kimliği ve izleme yok).</li>
+    <li><strong>Meta Platforms Ireland Ltd. / Meta Platforms, Inc. (ABD):</strong> reklam ölçümü ve reklam hedeflemesi (yalnız içeriksiz olaylar; reklam kimliği yalnız izinle).</li>
     <li><strong>Apple Inc.:</strong> ödeme, uygulama dağıtımı ve cihaz doğrulama (App Attest).</li>
     <li><strong>Sunucu barındırma hizmeti sağlayıcısı:</strong> Uygulama sunucusunun çalıştırılması.</li>
     <li>Yetkili kamu kurum ve kuruluşları: hukuki zorunluluk hâlinde.</li>
