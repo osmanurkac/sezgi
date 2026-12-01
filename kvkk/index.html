@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sezgi · KVKK Aydınlatma Metni</title>
-<meta name="description" content="Sezgi iOS uygulaması 6698 sayılı KVKK kapsamında aydınlatma metni.">
+<meta name="description" content="Sezgi iOS ve Android uygulaması 6698 sayılı KVKK kapsamında aydınlatma metni.">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
   <h1>KVKK Aydınlatma Metni</h1>
   <p class="meta">Son güncelleme: 18 Kasım 2026</p>
 
-  <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") madde 10 uyarınca, Sezgi iOS uygulamasını ("Uygulama") kullanırken işlenen kişisel verileriniz hakkında sizi bilgilendirmek isteriz. Ayrıntılı açıklama için <a href="../gizlilik/">Gizlilik Politikası</a>'na bakabilirsiniz.</p>
+  <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") madde 10 uyarınca, Sezgi iOS ve Android uygulamalarını ("Uygulama") kullanırken işlenen kişisel verileriniz hakkında sizi bilgilendirmek isteriz. Ayrıntılı açıklama için <a href="../gizlilik/">Gizlilik Politikası</a>'na bakabilirsiniz.</p>
 
   <h2>1. Veri sorumlusu</h2>
   <p>Osman Tarık Urkaç (bireysel geliştirici) · E-posta: <a href="mailto:osmantarikurkac1@gmail.com">osmantarikurkac1@gmail.com</a></p>
@@ -23,11 +23,11 @@
   <table>
     <tr><th>Veri kategorisi</th><th>Örnekler</th><th>Nerede</th></tr>
     <tr><td>Kimlik (isteğe bağlı)</td><td>Hitap adı / lakap</td><td>Cihaz; analiz isteğinde yapay zekâ sağlayıcısına (saklanmaz)</td></tr>
-    <tr><td>İşlem güvenliği</td><td>Rastgele anonim uygulama kimliği ve özeti, Apple App Attest anahtarı, teknik istek kayıtları (içeriksiz)</td><td>Cihaz ve sunucu</td></tr>
+    <tr><td>İşlem güvenliği</td><td>Rastgele anonim uygulama kimliği ve özeti, Apple App Attest anahtarı (yalnız iOS), teknik istek kayıtları (içeriksiz)</td><td>Cihaz ve sunucu</td></tr>
     <tr><td>Müşteri işlem</td><td>Abonelik ve satın alma durumu, günlük kullanım sayaçları</td><td>Sunucu, RevenueCat</td></tr>
     <tr><td>Kullanıcı içeriği</td><td>Ekran görüntüsünden okunan ya da yapıştırılan mesaj metinleri, taslaklar, notlar, koç mesajları; İlk Mesaj özelliğinde seçilen story/profil görseli</td><td>Cihaz; onayla yapay zekâ sağlayıcısına (sunucuda saklanmaz)</td></tr>
     <tr><td>Kullanım ve teknik veriler</td><td>Açılan ekranlar ve kullanılan özellikler (içeriksiz olaylar), çökme raporları, Firebase uygulama örneği kimliği, cihaz modeli, işletim sistemi sürümü, dil</td><td>Cihaz; Google Firebase (Analytics, Crashlytics)</td></tr>
-    <tr><td>Pazarlama (reklam ölçümü)</td><td>Kurulum/açılış ve huni olayları (içeriksiz), deneme ve abonelik olayları (ürün, tutar), Meta anonim kimliği; yalnız iOS izleme izni verilirse reklam kimliği (IDFA)</td><td>Cihaz; Meta (SDK ve RevenueCat üzerinden Conversions API)</td></tr>
+    <tr><td>Pazarlama (reklam ölçümü)</td><td>Kurulum/açılış ve huni olayları (içeriksiz), deneme ve abonelik olayları (ürün, tutar), Meta anonim kimliği; yalnız iOS izleme izni verilirse reklam kimliği (IDFA); Android uygulaması reklam kimliği toplamaz</td><td>Cihaz; Meta (SDK ve RevenueCat üzerinden Conversions API)</td></tr>
     <tr><td>Diğer</td><td>Yaş aralığı, ton ve yazım stili tercihleri, "cevap geldi mi" geri bildirimleri</td><td>Cihaz; istatistik olarak sunucu (içeriksiz)</td></tr>
   </table>
   </div>
@@ -48,7 +48,7 @@
     <li>Hizmetin sunulması için gerekli işlemler: bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (KVKK m.5/2-c),</li>
     <li>Güvenlik ve kötüye kullanımın önlenmesi: temel hak ve özgürlüklerinize zarar vermemek kaydıyla veri sorumlusunun meşru menfaati (m.5/2-f),</li>
     <li>Mesaj metinlerinin ve görsellerin yapay zekâ sağlayıcısına iletilmesi ve yurt dışına aktarımı: Uygulamadaki onay ekranında verdiğiniz <strong>açık rıza</strong> (m.5/1, m.9). Onay vermezseniz Uygulama yalnızca örnek modda çalışır,</li>
-    <li>Reklam ölçümü amacıyla Meta'ya aktarım ve yurt dışına aktarım: iOS'un izleme iznine verdiğiniz <strong>açık rıza</strong> (m.5/1, m.9); izin vermezseniz reklam kimliğiniz paylaşılmaz, yalnız Apple'ın toplu ölçüm yöntemleri kullanılır,</li>
+    <li>Reklam ölçümü amacıyla Meta'ya aktarım ve yurt dışına aktarım: iOS'un izleme iznine verdiğiniz <strong>açık rıza</strong> (m.5/1, m.9); izin vermezseniz reklam kimliğiniz paylaşılmaz, yalnız Apple'ın toplu ölçüm yöntemleri kullanılır (Android'de reklam kimliği hiç toplanmaz),</li>
     <li>Yasal yükümlülükler: kanunlarda açıkça öngörülmesi ve hukuki yükümlülüğün yerine getirilmesi (m.5/2-a, ç).</li>
   </ul>
 
@@ -58,7 +58,8 @@
     <li><strong>RevenueCat, Inc. (ABD):</strong> abonelik durumunun yönetimi.</li>
     <li><strong>Google LLC (ABD):</strong> Firebase Analytics ve Crashlytics; içeriksiz kullanım istatistikleri ve çökme raporları (reklam kimliği ve izleme yok).</li>
     <li><strong>Meta Platforms Ireland Ltd. / Meta Platforms, Inc. (ABD):</strong> reklam ölçümü ve reklam hedeflemesi (yalnız içeriksiz olaylar; reklam kimliği yalnız izinle).</li>
-    <li><strong>Apple Inc.:</strong> ödeme, uygulama dağıtımı ve cihaz doğrulama (App Attest).</li>
+    <li><strong>Apple Inc.:</strong> ödeme, uygulama dağıtımı ve cihaz doğrulama (App Attest) — iOS.</li>
+    <li><strong>Google LLC (Google Play, ML Kit):</strong> ödeme ve uygulama dağıtımı; ML Kit metin tanıma cihazda çalışır, Google'a yalnız anonim teknik kullanım bilgisi iletebilir — Android.</li>
     <li><strong>Sunucu barındırma hizmeti sağlayıcısı:</strong> Uygulama sunucusunun çalıştırılması.</li>
     <li>Yetkili kamu kurum ve kuruluşları: hukuki zorunluluk hâlinde.</li>
   </ul>
@@ -74,7 +75,7 @@
   <p>Kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme haklarına sahipsiniz.</p>
   <p>Uygulama içinden <strong>Profil › Gizlilik ve veri</strong> bölümünde verilerinizi indirebilir (Verilerimi indir), geçmişinizi ve hesabınızı silebilir, yapay zekâ onayınızı geri çekebilirsiniz. Diğer talepleriniz için <a href="mailto:osmantarikurkac1@gmail.com">osmantarikurkac1@gmail.com</a> adresine yazabilirsiniz; başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır.</p>
 
-  <footer><a href="../">Destek</a> · <a href="../gizlilik/">Gizlilik Politikası</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Kullanım Koşulları (Apple EULA)</a></footer>
+  <footer><a href="../">Destek</a> · <a href="../gizlilik/">Gizlilik Politikası</a> · <a href="../kosullar/">Kullanım Koşulları (Android)</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Kullanım Koşulları (iOS – Apple EULA)</a></footer>
 </main>
 </body>
 </html>
